@@ -4,7 +4,7 @@
 
 This repository indexes my public preprints and accompanying formal verification packages. Each paper is maintained in its own self-contained repository (LaTeX source, deterministic PDF, Lean 4 formalization and/or reproducible verification scripts, `SHA256SUMS`, and GitHub Actions CI), archived with a permanent Zenodo DOI and independently verified on certXiv and Hexagon.
 
-**12 published preprints** · **12/12 Zenodo DOIs** · **11/12 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.1/100** (range 71–88) · **6 on Hexagon**
+**13 published preprints** · **13/13 Zenodo DOIs** · **11/13 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.1/100** (range 71–88) · **6 on Hexagon**
 
 ## Hypergraph Extremal Problems (Apex Hypergraphs & Loose Triangles)
 
@@ -27,6 +27,7 @@ This repository indexes my public preprints and accompanying formal verification
 
 | Paper | Summary | Zenodo DOI | certXiv | Hexagon |
 |---|---|---|---|---|
+| [**A square-root bound for the girth of the ternary Lazebnik–Ustimenko graphs**](https://github.com/king-tero/ternary-lazebnik-ustimenko-girth) | Quantitative O(√k) girth excess and explicit O(k<sup>2/3</sup>) bound for D(k,3), bounded gaps, and substitution obstruction; 221 Lean 4 theorems. | [`zenodo.25533461`](https://doi.org/10.5281/zenodo.25533461) | [`2612.00164`](https://certxiv.org/abs/certxiv:2612.00164)<br>`TCB-3` | — |
 | [**Fourteen-cycles in the Terlep–Williford graphs**](https://github.com/king-tero/terlep-williford-fourteen-cycles) | Excludes 14-cycles, determines girth, 12-cycle counts, and exact component counts in Terlep–Williford graphs; Lean 4. | [`zenodo.25506082`](https://doi.org/10.5281/zenodo.25506082) | [`2612.00151`](https://certxiv.org/abs/certxiv:2612.00151)<br>`TCB-0` · **86/100** | [`2612.05741`](https://hexagonmath.org/2612.05741) |
 | [**Diameters and eigenvalues of the Lazebnik–Ustimenko graphs**](https://github.com/king-tero/lazebnik-ustimenko-diameters-eigenvalues) | Resolves diameter and spectral problems (Lazebnik–Wang Conjectures 71–72) for D(k,q); 120 Lean 4 theorems. | [`zenodo.25526619`](https://doi.org/10.5281/zenodo.25526619) | [`2612.00161`](https://certxiv.org/abs/certxiv:2612.00161)<br>`TCB-0` · **83/100** | — |
 
