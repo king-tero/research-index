@@ -4,7 +4,7 @@
 
 This repository indexes my public preprints and accompanying formal verification packages. Each paper is maintained in its own self-contained repository (LaTeX source, deterministic PDF, Lean 4 formalization and/or reproducible verification scripts, `SHA256SUMS`, and GitHub Actions CI), archived with a permanent Zenodo DOI and independently verified on certXiv and Hexagon.
 
-**16 published preprints** · **16/16 Zenodo DOIs** · **12/16 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.3/100** (range 71–88) · **6 on Hexagon**
+**17 published preprints** · **17/17 Zenodo DOIs** · **12/17 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.3/100** (range 71–88) · **6 on Hexagon**
 
 ## Hypergraph Extremal Problems (Apex Hypergraphs & Loose Triangles)
 
@@ -28,6 +28,7 @@ This repository indexes my public preprints and accompanying formal verification
 
 | Paper | Summary | Zenodo DOI | certXiv | Hexagon |
 |---|---|---|---|---|
+| [**A periodic lower bound and exact girths for the ternary Lazebnik–Ustimenko graphs**](https://github.com/king-tero/ternary-girth-obstructions) | Period-48 rigidity lower bound β(k) for D(k,3), search-free G(52)=60, exact girths for 2 ≤ k ≤ 179 (sharp on 84–179), and Theorem 13 reduction; 523 Lean 4 theorems. | [`zenodo.25539441`](https://doi.org/10.5281/zenodo.25539441) | [`2612.00168`](https://certxiv.org/abs/certxiv:2612.00168)<br>`TCB-2` | — |
 | [**A square-root bound for the girth of the ternary Lazebnik–Ustimenko graphs**](https://github.com/king-tero/ternary-lazebnik-ustimenko-girth) | Quantitative O(√k) girth excess and explicit O(k<sup>2/3</sup>) bound for D(k,3), bounded gaps, and substitution obstruction; 221 Lean 4 theorems. | [`zenodo.25533461`](https://doi.org/10.5281/zenodo.25533461) | [`2612.00164`](https://certxiv.org/abs/certxiv:2612.00164)<br>`TCB-0` · **85/100** | — |
 | [**Automorphisms of the Lazebnik–Ustimenko graphs**](https://github.com/king-tero/lazebnik-ustimenko-automorphism) | Determines part-exchanging and full automorphism groups of D(k,q) and CD(k,q) (Lazebnik–Wang Problem 44); 146 Lean 4 theorems for even q. | [`zenodo.25534441`](https://doi.org/10.5281/zenodo.25534441) | [`2612.00165`](https://certxiv.org/abs/certxiv:2612.00165)<br>`TCB-0` | — |
 | [**Fourteen-cycles in the Terlep–Williford graphs**](https://github.com/king-tero/terlep-williford-fourteen-cycles) | Excludes 14-cycles, determines girth, 12-cycle counts, and exact component counts in Terlep–Williford graphs; Lean 4. | [`zenodo.25506082`](https://doi.org/10.5281/zenodo.25506082) | [`2612.00151`](https://certxiv.org/abs/certxiv:2612.00151)<br>`TCB-0` · **86/100** | [`2612.05741`](https://hexagonmath.org/2612.05741) |
