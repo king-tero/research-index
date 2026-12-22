@@ -4,7 +4,7 @@
 
 This repository indexes my public preprints and accompanying formal verification packages. Each paper is maintained in its own self-contained repository (LaTeX source, deterministic PDF, Lean 4 formalization and/or reproducible verification scripts, `SHA256SUMS`, and GitHub Actions CI), archived with a permanent Zenodo DOI and independently verified on certXiv and Hexagon.
 
-**16 published preprints** · **16/16 Zenodo DOIs** · **13/16 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.4/100** (range 71–88) · **6 on Hexagon**
+**16 published preprints** · **16/16 Zenodo DOIs** · **13/16 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.3/100** (range 71–88) · **6 on Hexagon**
 
 ## Hypergraph Extremal Problems (Apex Hypergraphs & Loose Triangles)
 
@@ -37,7 +37,7 @@ This repository indexes my public preprints and accompanying formal verification
 
 | Paper | Summary | Zenodo DOI | certXiv | Hexagon |
 |---|---|---|---|---|
-| [**Maximum four-general sets in PG(5,4) and six-point exchanges**](https://github.com/king-tero/pg54-four-general-classification) | Classifies all maximal 21-point 4-general sets in PG(5,4) (equivalently [21,15,5]<sub>4</sub> codes) into 2 classes, intersection counts, and 6-point exchanges. | [`zenodo.25534489`](https://doi.org/10.5281/zenodo.25534489) | [`2612.00166`](https://certxiv.org/abs/certxiv:2612.00166)<br>`TCB-2` | — |
+| [**Maximum four-general sets in PG(5,4) and six-point exchanges**](https://github.com/king-tero/pg54-four-general-classification) | Classifies all maximal 21-point 4-general sets in PG(5,4) (equivalently [21,15,5]<sub>4</sub> codes) into 2 classes, intersection counts, and 6-point exchanges. | [`zenodo.25534489`](https://doi.org/10.5281/zenodo.25534489) | [`2612.00166`](https://certxiv.org/abs/certxiv:2612.00166)<br>`TCB-2` · **80/100** | — |
 | [**Resolution of the Girth-Eight Conjecture and Nonexistence of Efficient Dominating Sets at Girth Seven for Well-ve-Covered Graphs**](https://github.com/king-tero/well-ve-covered-girth) | Resolves the girth-8 conjecture and proves nonexistence of efficient dominating sets at girth 7 for well-ve-covered graphs; Lean 4. | [`zenodo.25372806`](https://doi.org/10.5281/zenodo.25372806) | [`2612.00157`](https://certxiv.org/abs/certxiv:2612.00157)<br>`TCB-0` · **84/100** | — |
 | [**Regular K<sub>3</sub>-irregular graphs with fewer triangles than edges, and a 9-regular example of order 22**](https://github.com/king-tero/regular-k3-irregular-graphs) | Regular K<sub>3</sub>-irregular graphs with fewer triangles than edges and an explicit 9-regular example on 22 vertices. | [`zenodo.25502748`](https://doi.org/10.5281/zenodo.25502748) | [`2612.00155`](https://certxiv.org/abs/certxiv:2612.00155)<br>`TCB-2` · **77/100** | — |
 | [**Algebraic, Extremal, and Asymptotic Results on Box-Free 2-Colorings of Grids**](https://github.com/king-tero/box-free-grid-colorings) | Algebraic, extremal, and asymptotic bounds on box-free 2-colorings of grids; Lean 4. | [`zenodo.25372812`](https://doi.org/10.5281/zenodo.25372812) | [`2612.00156`](https://certxiv.org/abs/certxiv:2612.00156)<br>`TCB-0` · **71/100** | — |
