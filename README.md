@@ -4,7 +4,7 @@
 
 This repository indexes my public preprints and accompanying formal verification packages. Each paper is maintained in its own self-contained repository (LaTeX source, deterministic PDF, Lean 4 formalization and/or reproducible verification scripts, `SHA256SUMS`, and GitHub Actions CI), archived with a permanent Zenodo DOI and independently verified on certXiv and Hexagon.
 
-**22 published preprints** · **22/22 Zenodo DOIs** · **15/22 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.2/100** (range 71–88) · **11 on Hexagon**
+**23 published preprints** · **23/23 Zenodo DOIs** · **15/23 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.2/100** (range 71–88) · **11 on Hexagon**
 
 ## Hypergraph Extremal Problems (Apex Hypergraphs & Loose Triangles)
 
@@ -17,6 +17,7 @@ This repository indexes my public preprints and accompanying formal verification
 
 | Paper | Summary | Zenodo DOI | certXiv | Hexagon |
 |---|---|---|---|---|
+| [**Turán exponents of layered graphs with bounded parent sets**](https://github.com/king-tero/layered-graph-turan-exponents) | Determines the supremal Turán exponent 2 − 1/(r+1) for three-layer r-parent graphs (Erdős #146, arbitrary girth), proves O<sub>H</sub>(n<sup>2−1/(r+2)</sup>) for arbitrary consecutive-layer depth, and gives bounded-degree Δ ≤ 2r+ℓ counterexamples. | [`zenodo.25581231`](https://doi.org/10.5281/zenodo.25581231) | [`2612.00181`](https://certxiv.org/abs/certxiv:2612.00181)<br>`TCB-2` | — |
 | [**Polynomial compactness gaps for two and three bipartite graphs**](https://github.com/king-tero/compactness-gaps) | Explicit girth-8 pair {J,K} with individual order Θ(n<sup>4/3</sup>) and joint O(n<sup>94/71</sup>) (gap ≥ 2/213); triple {C<sub>6</sub>,K,H<sub>m</sub>} with exact joint order Θ<sub>m</sub>(n<sup>9/7</sup>) (exact gap 1/21). | [`zenodo.25580551`](https://doi.org/10.5281/zenodo.25580551) | [`2612.00178`](https://certxiv.org/abs/certxiv:2612.00178)<br>`TCB-2` | — |
 | [**Improved Turán bounds for hypercubes in every dimension at least four**](https://github.com/king-tero/hypercube-turan-bounds) | Improves the Janzer–Sudakov bound on ex(n,Q<sub>d</sub>) for every d ≥ 4, exceeds saving 1/(d−1) from d ≥ 9, and raises the second-order term to 1/d + 4/(3d<sup>2</sup>) + O(d<sup>−3</sup>). | [`zenodo.25580584`](https://doi.org/10.5281/zenodo.25580584) | [`2612.00179`](https://certxiv.org/abs/certxiv:2612.00179)<br>`TCB-2` | — |
 | [**The Turán number of the one-subdivision of K(3,t) for t at least 16**](https://github.com/king-tero/subdivision-k3t-sixteen) | Proves ex(n,K′<sub>3,t</sub>) = Θ(n<sup>4/3</sup>) for every fixed t ≥ 16 (down from 25) via weighted degree counting, plus a sharp 15-centre certificate over F<sub>7<sup>15</sup></sub> and a −1-square clique-subdivision proposition. | [`zenodo.25580589`](https://doi.org/10.5281/zenodo.25580589) | [`2612.00180`](https://certxiv.org/abs/certxiv:2612.00180)<br>`TCB-2` | — |
