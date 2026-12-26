@@ -4,7 +4,7 @@
 
 This repository indexes my public preprints and accompanying formal verification packages. Each paper is maintained in its own self-contained repository (LaTeX source, deterministic PDF, Lean 4 formalization and/or reproducible verification scripts, `SHA256SUMS`, and GitHub Actions CI), archived with a permanent Zenodo DOI and independently verified on certXiv and Hexagon.
 
-**23 published preprints** · **23/23 Zenodo DOIs** · **21/23 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.9/100** (range 68–90) · **23 on Hexagon**
+**24 published preprints** · **24/24 Zenodo DOIs** · **21/24 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.9/100** (range 68–90) · **24 on Hexagon**
 
 ## Hypergraph Extremal Problems (Apex Hypergraphs & Loose Triangles)
 
@@ -17,6 +17,7 @@ This repository indexes my public preprints and accompanying formal verification
 
 | Paper | Summary | Zenodo DOI | certXiv | Hexagon |
 |---|---|---|---|---|
+| [**One root neighbour suffices for powers of balanced trees**](https://github.com/king-tero/balanced-tree-powers) | Answers Question 7.1 of Liu and Dai: proves ex(n,T<sub>R</sub><sup>k</sup>) = O<sub>T,k</sub>(n<sup>2−1/ρ</sup>) (prescribed bipartite hosts) for all fixed powers of balanced rooted trees where every non-root has a root neighbour, and determines the exact exponent 2 − 1/λ<sub>*</sub> for large powers of unbalanced trees under the same condition. | [`zenodo.25655428`](https://doi.org/10.5281/zenodo.25655428) | [`2612.00185`](https://certxiv.org/abs/certxiv:2612.00185)<br>`TCB-2` | [`2612.08357`](https://hexagonmath.org/2612.08357) |
 | [**Turán exponents of layered graphs with bounded parent sets**](https://github.com/king-tero/layered-graph-turan-exponents) | Determines the supremal Turán exponent 2 − 1/(r+1) for three-layer r-parent graphs (Erdős #146, arbitrary girth), proves O<sub>H</sub>(n<sup>2−1/(r+2)</sup>) for arbitrary consecutive-layer depth, and gives bounded-degree Δ ≤ 2r+ℓ counterexamples. | [`zenodo.25581231`](https://doi.org/10.5281/zenodo.25581231) | [`2612.00181`](https://certxiv.org/abs/certxiv:2612.00181)<br>`TCB-0` · **82/100** | [`2612.06823`](https://hexagonmath.org/2612.06823) |
 | [**Polynomial compactness gaps for two and three bipartite graphs**](https://github.com/king-tero/compactness-gaps) | Explicit girth-8 pair {J,K} with individual order Θ(n<sup>4/3</sup>) and joint O(n<sup>94/71</sup>) (gap ≥ 2/213); triple {C<sub>6</sub>,K,H<sub>m</sub>} with exact joint order Θ<sub>m</sub>(n<sup>9/7</sup>) (exact gap 1/21). | [`zenodo.25580551`](https://doi.org/10.5281/zenodo.25580551) | [`2612.00178`](https://certxiv.org/abs/certxiv:2612.00178)<br>`TCB-0` · **90/100** | [`2612.06824`](https://hexagonmath.org/2612.06824) |
 | [**Improved Turán bounds for hypercubes in every dimension at least four**](https://github.com/king-tero/hypercube-turan-bounds) | Improves the Janzer–Sudakov bound on ex(n,Q<sub>d</sub>) for every d ≥ 4, exceeds saving 1/(d−1) from d ≥ 9, and raises the second-order term to 1/d + 4/(3d<sup>2</sup>) + O(d<sup>−3</sup>). | [`zenodo.25580584`](https://doi.org/10.5281/zenodo.25580584) | [`2612.00179`](https://certxiv.org/abs/certxiv:2612.00179)<br>`TCB-0` · **86/100** | [`2612.06825`](https://hexagonmath.org/2612.06825) |
