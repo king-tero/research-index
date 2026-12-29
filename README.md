@@ -4,7 +4,7 @@
 
 This repository indexes my public preprints and accompanying formal verification packages. Each paper is maintained in its own self-contained repository (LaTeX source, deterministic PDF, Lean 4 formalization and/or reproducible verification scripts, `SHA256SUMS`, and GitHub Actions CI), archived with a permanent Zenodo DOI and independently verified on certXiv and Hexagon.
 
-**29 published preprints** · **29/29 Zenodo DOIs** · **24/29 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.3/100** (range 67–90) · **29 on Hexagon**
+**30 published preprints** · **30/30 Zenodo DOIs** · **24/30 Lean 4 `TCB-0` verified** · **certXiv mean score: 81.3/100** (range 67–90) · **30 on Hexagon**
 
 ## Hypergraph Extremal Problems (Apex Hypergraphs & Loose Triangles)
 
@@ -17,6 +17,7 @@ This repository indexes my public preprints and accompanying formal verification
 
 | Paper | Summary | Zenodo DOI | certXiv | Hexagon |
 |---|---|---|---|---|
+| [**An exponential threshold for definable Zarankiewicz graphs**](https://github.com/king-tero/definable-zarankiewicz-barrier) | Proves that the definable Zarankiewicz threshold grows exponentially in s in every characteristic: 2<sup>⌈s/48⌉</sup>−1 ≤ τ(s) ≤ τ<sub>p</sub>(s) ≤ ⌊2<sup>s+40√s</sup>⌋+1 for all fixed first-order formulas over F<sub>q</sub>, with linear edge-disjoint packings on arbitrary column subsets (sharp exponent 2−2/s for whole definable graphs) and a general rational-point concentration theorem for projective varieties. | [`zenodo.25771389`](https://doi.org/10.5281/zenodo.25771389) | [`2612.00223`](https://certxiv.org/abs/certxiv:2612.00223)<br>`TCB-2` | [`2612.11621`](https://hexagonmath.org/2612.11621) |
 | [**Zarankiewicz exponents for graphs definable over finite fields**](https://github.com/king-tero/definable-zarankiewicz-exponents) | Determines the sharp Zarankiewicz exponent 2 − 2/s (O(q<sup>2s−2</sup>) edges at n = q<sup>s</sup>, e.g. O(q<sup>6</sup>) for K<sub>4,4</sub>) for first-order definable graphs over F<sub>q</sub> for every s ≥ 4 across the quadratic range s ≤ t ≤ ⌊s/2⌋(s−2) (s ≥ 14; 4900 at s=100), plus linear edge-disjoint packings at the KST scale O(q<sup>2s−1</sup>). | [`zenodo.25717021`](https://doi.org/10.5281/zenodo.25717021) | [`2612.00208`](https://certxiv.org/abs/certxiv:2612.00208)<br>`TCB-2` · **76/100** | [`2612.10246`](https://hexagonmath.org/2612.10246) |
 | [**Zarankiewicz bounds on arbitrary vertex subsets of definable graphs over finite fields**](https://github.com/king-tero/definable-incidence-power-savings) | Proves power-saving Zarankiewicz bounds O(q<sup>2s−1−2/(s+t)</sup>) (O(q<sup>27/4</sup>) = O(n<sup>27/16</sup>) for K<sub>4,4</sub>) and linear edge-disjoint K<sub>s,t</sub>-packings on arbitrary vertex subsets of definable graphs over F<sub>q</sub> for all 4 ≤ s ≤ t ≤ 2s−4 via a sparse bounded-power spectral criterion and grid walks. | [`zenodo.25717788`](https://doi.org/10.5281/zenodo.25717788) | [`2612.00209`](https://certxiv.org/abs/certxiv:2612.00209)<br>`TCB-2` · **67/100** | [`2612.10256`](https://hexagonmath.org/2612.10256) |
 | [**Sharp extremal exponents for powers of balanced rooted trees**](https://github.com/king-tero/sharp-tree-power-exponents) | Determines the exact unattained supremum 2 − 1/(ρ + (⌊ρ⌋+1−ρ)/⌊ρ⌋) at every rational density ρ ≥ 2 (closing all gaps, e.g. 34/21 at 9/4), the exact profile E<sub>b</sub>(ρ) for any prescribed number b of bare vertices (e.g. 11/7 for b=1 at ρ=2), and one-sided limits/finite defects under strict balance via exterior powers and signed subspace interpolation; 415 Lean 4 theorems (TCB-0). | [`zenodo.25673902`](https://doi.org/10.5281/zenodo.25673902) | [`2612.00189`](https://certxiv.org/abs/certxiv:2612.00189)<br>`TCB-0` · **86/100** | [`2612.08955`](https://hexagonmath.org/2612.08955) |
@@ -61,4 +62,4 @@ This repository indexes my public preprints and accompanying formal verification
 - **AI assistance disclosure:** These manuscripts and formalizations were developed in an AI-assisted mathematical research and formalization workflow; full methodological disclosures and formal scope notes appear in each paper and repository.
 - **License:** Code, verification artifacts, and documentation in these repositories are released under the [Apache License 2.0](LICENSE) unless stated otherwise inside an individual repository.
 
-*Index generated from structured release metadata on 2026-12-28.*
+*Index generated from structured release metadata on 2026-12-29.*
